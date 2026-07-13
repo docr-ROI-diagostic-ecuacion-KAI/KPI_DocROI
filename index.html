@@ -23,10 +23,6 @@
     </header>
     <div class="kpi-app-shell">
       <aside class="kpi-sidebar">
-        <a class="kpi-brand" href="#intro">
-          <img src="https://docroi.marketing/wp-content/uploads/2024/12/Logo_Doctor_ROI.jpg" alt="DOC ROI" />
-          <span><strong>BSC KPI Builder</strong><small>Pildora Doc ROI</small></span>
-        </a>
         <nav class="kpi-menu" id="stepMenu"></nav>
         <div class="side-note">
           <span>Metodo</span>
@@ -36,27 +32,7 @@
       </aside>
 
       <main class="kpi-main">
-        <section class="intro-panel" id="intro">
-          <div>
-            <p class="eyebrow">Pildora BSC KPI Doc ROI</p>
-            <h1>Del objetivo al KPI accionable</h1>
-            <p>
-              Aprende a ordenar metas, conectar causa-efecto y configurar indicadores que no solo midan:
-              tambien activen alarmas, contramedidas, presupuesto y decisiones de mejora.
-            </p>
-          </div>
-          <div class="hero-side">
-            <img src="https://docroi.marketing/wp-content/uploads/2026/06/train_trainers.png" alt="Criterio de dificultad Doc ROI" />
-            <strong>Criterio de dificultad.</strong>
-            <span>Videre modelo.</span>
-            <div class="intro-actions">
-              <button class="btn primary" id="loadDemo" type="button">Cargar ejemplo feliz</button>
-              <button class="btn secondary" id="resetBlank" type="button">Empezar desde cero</button>
-            </div>
-          </div>
-        </section>
-
-        <section class="learning-frame" aria-label="Zona de formacion">
+        <section class="learning-frame" id="intro" aria-label="Zona de formacion">
           <div>
             <p class="eyebrow" id="trainingKicker">Paso 1</p>
             <h2 id="trainingTitle">Mapa estrategico Norton y Kaplan</h2>
@@ -70,6 +46,10 @@
         </section>
 
         <section class="work-frame">
+          <div class="workspace-actions">
+            <button class="btn primary" id="loadDemo" type="button">Cargar ejemplo feliz</button>
+            <button class="btn secondary" id="resetBlank" type="button">Empezar desde cero</button>
+          </div>
           <div id="workspace"></div>
         </section>
 

@@ -848,6 +848,7 @@ document.addEventListener("click", (event) => {
     activeStep = step.dataset.step;
     render();
     setTimeout(() => document.querySelector(".learning-frame")?.scrollIntoView({ behavior: "smooth", block: "start" }), 0);
+    return;
   }
   const edit = event.target.closest("[data-edit-kpi]");
   if (edit) openKpi(edit.dataset.editKpi);
